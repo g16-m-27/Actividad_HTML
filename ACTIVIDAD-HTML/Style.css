@@ -1,0 +1,269 @@
+
+/* ESTILOS GENERALES */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    background: linear-gradient(135deg, #173b64, #2875a8);
+    color: white;
+    padding: 15px 0;
+}
+
+.encabezado h1 {
+    letter-spacing: 1px;
+}
+
+/* MENU DE NAVEGACION */
+
+.menu-principal {
+    background-color: #173b64;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.menu-principal .nav-link {
+    color: white;
+    font-weight: bold;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.menu-principal .nav-link:hover {
+    color: #ffd166;
+}
+
+.navbar-brand {
+    color: white;
+}
+
+/* SECCION INICIO */
+
+.seccion-inicio {
+    background: linear-gradient(135deg, #e9f2fa, #ffffff);
+    padding: 30px 0;
+}
+
+.seccion-inicio h2 {
+    color: #173b64;
+}
+
+.etiqueta {
+    background-color: #d6e9f8;
+    color: #173b64;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* BOTONES */
+
+.btn-principal {
+    background-color: #245580;
+    color: white;
+    border: 2px solid #245580;
+    border-radius: 8px;
+    padding: 10px 22px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: #173b64;
+    border-color: #173b64;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* TITULOS DE SECCION */
+
+.titulo-seccion {
+    color: #173b64;
+    font-weight: bold;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.titulo-seccion::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background-color: #2875a8;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+/* QUIENES SOMOS */
+
+.contenido-nosotros {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+#quienes-somos img,
+.seccion-inicio img {
+    width: 100%;
+    object-fit: cover;
+}
+
+/* SERVICIOS */
+
+.seccion-servicios {
+    background-color: #eaf1f7;
+}
+
+.tarjeta-servicio {
+    border: none;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta-servicio h3 {
+    color: #173b64;
+}
+
+.icono-servicio {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+/* CONTACTO */
+
+.informacion-contacto {
+    background-color: #e9f2fa;
+    border: 1px solid #d4e2ef;
+}
+
+.informacion-contacto h3,
+.informacion-contacto h4 {
+    color: #173b64;
+}
+
+.informacion-contacto a {
+    color: #245580;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.informacion-contacto a:hover {
+    text-decoration: underline;
+}
+
+.formulario-contacto {
+    background-color: white;
+    border: 1px solid #e1e5ea;
+}
+
+.formulario-contacto h3 {
+    color: #173b64;
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 11px;
+}
+
+.form-control:focus {
+    border-color: #2875a8;
+    box-shadow: 0 0 0 0.2rem rgba(40, 117, 168, 0.15);
+}
+
+/* VIDEO */
+
+.seccion-video {
+    background-color: #eaf1f7;
+}
+
+/* INFORMACION COMPLEMENTARIA */
+
+.informacion-extra {
+    background-color: white;
+    border: 1px solid #dce5ed;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.informacion-extra h3 {
+    color: #245580;
+}
+
+/* IMAGENES */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* PIE DE PAGINA */
+
+.pie-pagina {
+    background-color: #173b64;
+    color: white;
+}
+
+.pie-pagina p {
+    margin: 5px;
+}
+
+/* ADAPTACION PARA PANTALLAS PEQUEÑAS */
+
+@media (max-width: 768px) {
+
+    .encabezado h1 {
+        font-size: 27px;
+    }
+
+    .seccion-inicio {
+        text-align: center;
+    }
+
+    .seccion-inicio h2 {
+        font-size: 30px;
+    }
+
+    .seccion-inicio .btn {
+        display: block;
+        width: 100%;
+        margin: 10px 0 !important;
+    }
+
+    .contenido-nosotros {
+        padding: 18px;
+    }
+
+    .informacion-contacto,
+    .formulario-contacto {
+        padding: 20px !important;
+    }
+
+    .menu-principal .nav-link {
+        margin-left: 0;
+        padding: 10px;
+    }
+
+}
